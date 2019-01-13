@@ -4,9 +4,9 @@
 
 	/**
 	 * @author Samuel Oliveira - samuk.exe@hotmail.com
-	 * Data: 12/01/2019 - 14:06
+	 * Data: 16/12/2018 - 14:06
 	 */
-	public class TesteAssinaturaPdfImagem {
+	public class TesteAssinaturaPdf {
 
 		public static void main(String[] args) {
 			try {
@@ -18,29 +18,19 @@
 
 				//Monta Objeto de assinatura
 				AssinaturaModel assinaturaModel = new AssinaturaModel();
-				assinaturaModel.setCaminhoPdf("d:/teste.pdf");
-				assinaturaModel.setCaminhoPdfAssinado("d:/testeAssinado.pdf");
+				assinaturaModel.setCaminhoPdf("d:/termo.pdf");
+				assinaturaModel.setCaminhoPdfAssinado("d:/termoAssinado.pdf");
 				assinaturaModel.setCertificado(certificado);
 				assinaturaModel.setNomeAssinatura("Samuel Oliveira");
 				assinaturaModel.setLocalAssinatura("São Paulo - SP - Brasil");
 				assinaturaModel.setMotivoAssinatura("Motivo assinatura");
 				assinaturaModel.setSenhaCertificado(senhaCertificado.toCharArray());
 
-				//Número da Pagina que será assinado
-				assinaturaModel.setPagina(1);
-				assinaturaModel.setCaminhoImagem("d:/assinatura.png");
-
-				//Posicao da Imagem na Página
-				assinaturaModel.setPosicaoX(0);
-				assinaturaModel.setPosicaoY(0);
-
-				assinaturaModel.setZoomImagem(-50);
-
 				//Caso queira usar TSA
 				//assinaturaModel.setTsa("http://sha256timestamp.ws.symantec.com/sha256/timestamp");
 
-				AssinaPdfImagem assinaPdfImagem = new AssinaPdfImagem(assinaturaModel);
-				assinaPdfImagem.assina();
+				AssinaPdf assinaPdf = new AssinaPdf(assinaturaModel);
+				assinaPdf.assina();
 
 			} catch (Exception e) {
 				e.printStackTrace();
