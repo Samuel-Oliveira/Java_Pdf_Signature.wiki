@@ -14,5 +14,5 @@ Para Iniciar :
 ```
 ## **Tutoriais**
 
-- **01 - Assina Pdf Sem Imagem** : https://github.com/Samuel-Oliveira/Java_NFe/wiki/01-:-Configuracoes
-- **02 - Assina Pdf com Imagem** : https://github.com/Samuel-Oliveira/Java_NFe/wiki/02-:-Ambiente-Web
+- **01 - Assina Pdf Sem Imagem** : https://github.com/Samuel-Oliveira/Java_Pdf_Signature/wiki/01-:-Assina-Pdf-sem-Imagem
+- **02 - Assina Pdf com Imagem** : https://github.com/Samuel-Oliveira/Java_Pdf_Signature/wiki/02-:-Assina-Pdf-com-Imagem
