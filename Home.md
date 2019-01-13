@@ -16,3 +16,5 @@ Para Iniciar :
 
 - **01 - Assina Pdf Sem Imagem** : https://github.com/Samuel-Oliveira/Java_Pdf_Signature/wiki/01-:-Assina-Pdf-sem-Imagem
 - **02 - Assina Pdf com Imagem** : https://github.com/Samuel-Oliveira/Java_Pdf_Signature/wiki/02-:-Assina-Pdf-com-Imagem
+
+Para validar use o site: https://validator.docusign.com/
